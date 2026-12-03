@@ -14,6 +14,8 @@ Entry for make.fun's "Where the GPS Finally Gives Up" ($2, free entry): the one 
 
 `main.py` (Python standard library only, no network) assembles the line from its parts, checks it against the gate — a single line, 1–200 characters, not only whitespace — and writes it to `/output/entry.txt`.
 
+Gate check, verified locally 2026-12-03: the program writes exactly the 111-character line above, 1 line, inside the 1–200 character gate.
+
 ## Run it
 
 ```sh
